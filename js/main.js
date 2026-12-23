@@ -114,25 +114,6 @@
       coral: Math.random() > 0.45
     }));
 
-    // 3D Floating Wireframe Monolith Bars (echoing Two Pencils' // mark)
-    function makeBar(cx, cy, cz, w, h, d) {
-      const hw = w / 2, hh = h / 2, hd = d / 2;
-      return {
-        cx, cy, cz,
-        verts: [
-          [-hw, -hh, -hd], [hw, -hh, -hd], [hw, hh, -hd], [-hw, hh, -hd],
-          [-hw, -hh, hd], [hw, -hh, hd], [hw, hh, hd], [-hw, hh, hd]
-        ],
-        edges: [[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7]]
-      };
-    }
-
-    const shapes = [
-      makeBar(420, -140, 380, 26, 220, 26),
-      makeBar(476, -110, 410, 26, 220, 26),
-      makeBar(-480, 120, 520, 110, 110, 110)
-    ];
-
     window.addEventListener('pointermove', (e) => {
       tx = (e.clientX / window.innerWidth - 0.5) * 2;
       ty = (e.clientY / window.innerHeight - 0.5) * 2;
@@ -142,19 +123,6 @@
       const fov = 620;
       const s = fov / (fov + z);
       return { x: W * 0.52 + x * s, y: H * 0.48 + y * s, s };
-    }
-
-    function rot3(v, ax, ay) {
-      let [x, y, z] = v;
-      // Y rotation
-      const cy = Math.cos(ay), sy = Math.sin(ay);
-      const x1 = x * cy - z * sy;
-      const z1 = x * sy + z * cy;
-      // X rotation
-      const cx = Math.cos(ax), sx = Math.sin(ax);
-      const y2 = y * cx - z1 * sx;
-      const z2 = y * sx + z1 * cx;
-      return [x1, y2, z2];
     }
 
     let t = 0;
@@ -179,54 +147,13 @@
         ctx.fill();
       }
 
-      // Wireframe 3D Twin Bars & Cube
-      shapes.forEach((sh, idx) => {
-        const ax = Math.sin(t * 0.7 + idx) * 0.25 + my * 0.28;
-        const ay = t * (idx === 2 ? 0.55 : 0.4) + mx * 0.42;
-        const tiltZ = idx < 2 ? -0.34 : 0;
-        const projVerts = sh.verts.map((v) => {
-          // Z slant for the twin Two Pencils bars
-          const vx = v[0] * Math.cos(tiltZ) - v[1] * Math.sin(tiltZ);
-          const vy = v[0] * Math.sin(tiltZ) + v[1] * Math.cos(tiltZ);
-          const r = rot3([vx, vy, v[2]], ax, ay);
-          return project(r[0] + sh.cx - mx * 30, r[1] + sh.cy - my * 20, r[2] + sh.cz);
-        });
-
-        ctx.strokeStyle = idx < 2 ? 'rgba(224,122,95,0.28)' : 'rgba(168,213,186,0.16)';
-        ctx.lineWidth = idx < 2 ? 1.4 : 1;
-        ctx.beginPath();
-        for (const [a, b] of sh.edges) {
-          ctx.moveTo(projVerts[a].x, projVerts[a].y);
-          ctx.lineTo(projVerts[b].x, projVerts[b].y);
-        }
-        ctx.stroke();
-      });
-
       requestAnimationFrame(frame);
     }
     requestAnimationFrame(frame);
   }
 
   /* ------------------------------------------------------------
-     5. Mouse-Reactive 3D Hero Card Stack
-  ------------------------------------------------------------ */
-  const heroSection = document.getElementById('hero');
-  const heroDeck = document.getElementById('heroDeck');
-  if (heroSection && heroDeck && !RM) {
-    heroSection.addEventListener('pointermove', (e) => {
-      if (window.innerWidth < 900) return;
-      const r = heroSection.getBoundingClientRect();
-      const nx = (e.clientX - r.left) / r.width - 0.5;
-      const ny = (e.clientY - r.top) / r.height - 0.5;
-      heroDeck.style.transform = `rotateY(${nx * 14}deg) rotateX(${-ny * 10}deg)`;
-    }, { passive: true });
-    heroSection.addEventListener('pointerleave', () => {
-      heroDeck.style.transform = '';
-    });
-  }
-
-  /* ------------------------------------------------------------
-     6. Faithful UI Mockups (StreakBot, VaultCore, Online Voting)
+     5. Faithful UI Mockups (StreakBot, VaultCore, Online Voting)
   ------------------------------------------------------------ */
   function buildMockupHTML(type) {
     if (type === 'streakbot') {
@@ -317,11 +244,10 @@
           <div class="browser-bar">
             <div class="browser-dots"><i></i><i></i><i></i></div>
             <span class="browser-url">${p.displayUrl}</span>
-            ${p.liveUrl ? '<span class="browser-live-pill">LIVE</span>' : ''}
+            <span class="browser-num-pill">${p.num}</span>
           </div>
           <div class="orbit-slide-stage">
             ${renderPreviewMedia(p)}
-            <span class="orbit-slide-num">${p.num}</span>
           </div>
         </div>
       `)

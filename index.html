@@ -19,7 +19,7 @@
   <meta property="og:title" content="Two Pencils — Website Portfolio">
   <meta property="og:description"
     content="Interactive 3D showcase of production websites, AI tools, storytelling concepts, and web apps designed & built by Two Pencils Design Studio.">
-  <meta property="og:type" content="website">
+  <meta property="og:type" content="web12site">
   <meta property="og:image" content="assets/brand/og-image.jpg">
 
   <!-- Google Fonts matching twopencils.design -->
@@ -76,7 +76,8 @@
           <b id="studioClock">--:--</b>
         </div>
 
-        <a href="https://twopencils.framer.website/" target="_blank" rel="noopener noreferrer" class="nav-studio-link nav-studio-link--subtle">
+        <a href="https://twopencils.framer.website/" target="_blank" rel="noopener noreferrer"
+          class="nav-studio-link nav-studio-link--subtle">
           Design Portfolio ↗
         </a>
 
@@ -87,12 +88,19 @@
         <a href="#contact" class="nav-cta">
           <span class="nav-cta-label"><span>Start a Project</span><span aria-hidden="true">Start a Project</span></span>
           <span class="nav-cta-icon" aria-hidden="true">
-            <svg viewBox="0 0 16 16" fill="none"><path d="M4 12L12 4M12 4H5M12 4V11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></svg>
-            <svg viewBox="0 0 16 16" fill="none"><path d="M4 12L12 4M12 4H5M12 4V11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            <svg viewBox="0 0 16 16" fill="none">
+              <path d="M4 12L12 4M12 4H5M12 4V11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+            <svg viewBox="0 0 16 16" fill="none">
+              <path d="M4 12L12 4M12 4H5M12 4V11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
           </span>
         </a>
 
-        <button class="nav-menu-btn" id="menuBtn" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+        <button class="nav-menu-btn" id="menuBtn" type="button" aria-label="Toggle navigation menu"
+          aria-expanded="false">
           <span class="menu-line"></span>
           <span class="menu-line"></span>
         </button>
@@ -124,122 +132,83 @@
 
   <main id="top">
 
-    <!-- ============ 3D INTERACTIVE HERO ============ -->
-    <section class="hero" id="hero">
-      <!-- Real-time projected 3D wireframe & floating double-pencil canvas -->
+    <!-- ============ INTERACTIVE 3D GALLERY HERO ============ -->
+    <section class="stage-section stage-section--hero" id="showcase">
+      <!-- Real-time projected 3D wireframe & glowing depth particle canvas -->
       <canvas id="hero3dCanvas" class="hero-3d-canvas" aria-hidden="true"></canvas>
 
-      <div class="hero-bg" aria-hidden="true">
-        <div class="hero-glow hero-glow--coral"></div>
-        <div class="hero-glow hero-glow--mint"></div>
-        <div class="hero-grid-floor"></div>
+      <div class="stage-bg" aria-hidden="true">
+        <div class="stage-spotlight" id="stageSpotlight"></div>
+        <div class="stage-floor-grid"></div>
       </div>
 
-      <div class="container hero-layout">
-        <div class="hero-copy">
-          <div class="hero-eyebrow-row">
-            <a href="#showcase" class="hero-avail">
-              <span class="hero-avail-dot" aria-hidden="true"></span>
-              <span>Two Pencils &bull; 3D Web Portfolio</span>
-            </a>
-            <span class="hero-hand handwritten">move cursor to orbit</span>
-          </div>
+      <div class="container stage-header stage-header--centered">
+        <div class="hero-eyebrow-row">
+          <span class="hero-avail">
+            <span class="hero-avail-dot" aria-hidden="true"></span>
+            <span>Two Pencils &bull; Selected Works &bull; 3D Gallery</span>
+          </span>
+        </div>
 
-          <h1 class="hero-title">
-            <span class="hero-title-line">Websites</span>
-            <span class="hero-title-line">built with <em class="hero-italic">depth</em></span>
-            <span class="hero-title-line">&amp; craft<span class="coral-dot">.</span></span>
-          </h1>
+        <h1 class="stage-hero-title">We build websites with <em class="hero-italic">depth</em><span
+            class="coral-dot">.</span></h1>
 
-          <p class="hero-desc">
-            A spatial showcase of live websites, interactive 3D product experiences, conversational AI tools, and full-stack apps engineered by Two Pencils Design Studio across 7 industries.
-          </p>
+        <p class="stage-lead">Production websites, interactive 3D experiences, and AI web apps crafted for ambitious
+          brands. Drag or click any preview to explore.</p>
+      </div>
 
-          <div class="hero-actions">
-            <a href="#showcase" class="btn-primary">
-              <span>Enter 3D Gallery</span>
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                <path d="M8 2v12M3 9l5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
-              </svg>
-            </a>
-            <a href="https://twopencils.framer.website/" target="_blank" rel="noopener noreferrer" class="btn-ghost">
-              <span>Design Portfolio</span>
-              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                <path d="M4 12L12 4M12 4H6M12 4V10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
-              </svg>
-            </a>
-            <a href="https://www.twopencils.design/" target="_blank" rel="noopener noreferrer" class="btn-ghost btn-ghost--subtle">
-              <span>Main Studio Site ↗</span>
-            </a>
-          </div>
-
-          <div class="hero-stats" aria-label="Portfolio highlights">
-            <div class="hero-stat">
-              <strong>9</strong>
-              <span>Featured Builds</span>
-            </div>
-            <div class="hero-stat">
-              <strong>7</strong>
-              <span>Industries</span>
-            </div>
-            <div class="hero-stat">
-              <strong>4.9<span class="stat-star">★</span></strong>
-              <span>Client Rating</span>
-            </div>
-            <div class="hero-stat">
-              <strong>8+</strong>
-              <span>Years of Craft</span>
-            </div>
+      <!-- 3D Cylindrical Carousel Arena -->
+      <div class="carousel-arena" id="carouselArena" aria-label="3D interactive selected works carousel">
+        <div class="carousel-viewport" id="carouselViewport">
+          <div class="carousel-ring" id="carouselRing">
+            <!-- Populated by JS with true 3D transform-style cards -->
           </div>
         </div>
 
-        <!-- True CSS-3D Depth Hero Cluster -->
-        <div class="hero-deck-viewport" id="heroDeckViewport">
-          <div class="hero-deck" id="heroDeck" aria-label="Featured 3D website previews">
-            <div class="hero-deck-card hero-deck-card--back" data-open-project="solewell-clinical" role="button" tabindex="0" aria-label="Inspect SoleWell Clinical">
-              <div class="mini-chrome"><i></i><i></i><i></i><span>solewell.netlify.app</span></div>
-              <img src="assets/previews/solewell.png" alt="SoleWell Clinical 3D footwear preview" width="1440" height="900">
-            </div>
+        <!-- Sleek Horizontal Orbit Dock -->
+        <div class="container carousel-dock">
+          <button type="button" class="orbit-arrow" id="orbitPrev" aria-label="Previous project">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
 
-            <div class="hero-deck-card hero-deck-card--mid" data-open-project="rasi-fancy" role="button" tabindex="0" aria-label="Inspect Rasi Fancy">
-              <div class="mini-chrome"><i></i><i></i><i></i><span>rasi-fancy.vercel.app</span></div>
-              <img src="assets/previews/rasi-fancy.png" alt="Rasi Fancy boutique preview" width="1440" height="900">
-            </div>
-
-            <div class="hero-deck-card hero-deck-card--front" data-open-project="indigo-hour" role="button" tabindex="0" aria-label="Inspect The Indigo Hour">
-              <div class="mini-chrome"><i></i><i></i><i></i><span>indigo-hour.netlify.app</span></div>
-              <img src="assets/previews/indigo-hour.png" alt="The Indigo Hour interactive airline concept" width="1440" height="900">
-              <div class="hero-deck-glare" aria-hidden="true"></div>
-              <div class="hero-deck-badge">
-                <span class="badge-dot"></span>
-                Interactive Spotlight &bull; 01
+          <div class="orbit-active-bar" id="orbitActiveInfo">
+            <div class="orbit-bar-left">
+              <div class="orbit-active-meta">
+                <span class="orbit-active-num" id="orbitNum">01</span>
+                <span class="orbit-sep">/</span>
+                <span class="orbit-active-cat" id="orbitCat">Interactive Concept</span>
+                <span class="orbit-active-status" id="orbitStatus">Live Concept</span>
               </div>
+              <h2 class="orbit-active-title" id="orbitTitle">The Indigo Hour</h2>
+              <p class="orbit-active-desc" id="orbitDesc">Scroll-driven aviation storytelling concept.</p>
             </div>
 
-            <div class="hero-orbit-ring" aria-hidden="true"></div>
-
-            <div class="hero-stamp" aria-hidden="true">
-              <svg class="stamp-ring" viewBox="0 0 180 180" fill="none">
-                <defs>
-                  <path id="stampTop" d="M 28,90 a 62,62 0 0,1 124,0" />
-                  <path id="stampBot" d="M 152,90 a 62,62 0 0,1 -124,0" />
-                </defs>
-                <circle cx="90" cy="90" r="84" stroke="rgba(224,122,95,0.34)" stroke-width="1" stroke-dasharray="3 6" />
-                <text font-size="10.5" font-weight="600" fill="rgba(245,240,235,0.72)" letter-spacing="3.5">
-                  <textPath href="#stampTop" startOffset="50%" text-anchor="middle">TWO PENCILS STUDIO</textPath>
-                </text>
-                <text font-size="10.5" font-weight="600" fill="rgba(224,122,95,0.92)" letter-spacing="3.5">
-                  <textPath href="#stampBot" startOffset="50%" text-anchor="middle">EST. 2018 &bull; 3D WEB</textPath>
-                </text>
-              </svg>
-              <div class="stamp-bars"><i></i><i></i></div>
-            </div>
+            <div class="orbit-active-actions" id="orbitActions"></div>
           </div>
+
+          <button type="button" class="orbit-arrow" id="orbitNext" aria-label="Next project">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+
+        <!-- Minimal Progress Track + Auto-Orbit Toggle -->
+        <div class="container orbit-controls-row">
+          <div class="orbit-dots" id="orbitDots" role="tablist" aria-label="Jump to project"></div>
+          <button type="button" class="orbit-auto-btn" id="autoOrbitBtn" aria-pressed="true">
+            <span class="orbit-dot"></span>
+            <span id="autoOrbitLabel">Auto-Orbit: On</span>
+          </button>
         </div>
       </div>
 
-      <!-- Coral Marquee Ribbon -->
-      <div class="ribbon" aria-hidden="true">
+      <!-- Coral Marquee Ribbon Divider -->
+      <div class="ribbon ribbon--stage" aria-hidden="true">
         <div class="ribbon-track">
           <span>Interactive 3D Websites</span><em>//</em>
           <span>Custom Brand Storefronts</span><em>//</em>
@@ -254,71 +223,6 @@
           <span>Conversion UX</span><em>//</em>
           <span>Technical SEO</span><em>//</em>
         </div>
-      </div>
-    </section>
-
-    <!-- ============ INTERACTIVE 3D SELECTED WORKS STAGE ============ -->
-    <section class="stage-section" id="showcase">
-      <div class="stage-bg" aria-hidden="true">
-        <div class="stage-spotlight" id="stageSpotlight"></div>
-        <div class="stage-floor-grid"></div>
-      </div>
-
-      <div class="container stage-header">
-        <div>
-          <span class="section-eyebrow section-eyebrow--light">Selected Works &bull; Interactive 3D Gallery</span>
-          <h2 class="section-title section-title--light">Web Showcase<br>in <em class="hero-italic">motion</em><span class="coral-dot">.</span></h2>
-        </div>
-
-        <div class="stage-header-right">
-          <p class="stage-lead">Drag, swipe, or click any project floating in the 3D carousel below to inspect it up close — or switch straight to the full bento grid.</p>
-          <div class="stage-controls-hint">
-            <span class="hint-chip">↔ Drag to orbit</span>
-            <span class="hint-chip">Click card to focus</span>
-            <button type="button" class="hint-chip hint-chip--btn" id="autoOrbitBtn" aria-pressed="true">
-              <span class="orbit-dot"></span>
-              <span id="autoOrbitLabel">Auto-Orbit: On</span>
-            </button>
-          </div>
-        </div>
-      </div>
-
-      <!-- 3D Cylindrical Carousel Arena -->
-      <div class="carousel-arena" id="carouselArena" aria-label="3D interactive selected works carousel">
-        <div class="carousel-viewport" id="carouselViewport">
-          <div class="carousel-ring" id="carouselRing">
-            <!-- Populated by JS with true 3D transform-style cards -->
-          </div>
-        </div>
-
-        <!-- Orbit Navigation Bar -->
-        <div class="container carousel-hud">
-          <button type="button" class="orbit-arrow" id="orbitPrev" aria-label="Previous project">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
-              <path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-            </svg>
-          </button>
-
-          <div class="orbit-active-info" id="orbitActiveInfo">
-            <div class="orbit-active-top">
-              <span class="orbit-active-num" id="orbitNum">01</span>
-              <span class="orbit-active-cat" id="orbitCat">Interactive Concept</span>
-              <span class="orbit-active-status" id="orbitStatus">Live Concept</span>
-            </div>
-            <h3 class="orbit-active-title" id="orbitTitle">The Indigo Hour</h3>
-            <p class="orbit-active-desc" id="orbitDesc">Scroll-driven aviation storytelling concept.</p>
-            <div class="orbit-active-actions" id="orbitActions"></div>
-          </div>
-
-          <button type="button" class="orbit-arrow" id="orbitNext" aria-label="Next project">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
-              <path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-            </svg>
-          </button>
-        </div>
-
-        <!-- Progress Track -->
-        <div class="container orbit-dots" id="orbitDots" role="tablist" aria-label="Jump to project"></div>
       </div>
 
       <!-- Full Creative 3D Bento Grid & Filter Toolbar (All 9 Works Scannable) -->
@@ -351,7 +255,8 @@
               </button>
               <button type="button" class="view-btn" data-view="list" aria-pressed="false" title="Archive List">
                 <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-                  <path d="M2 3.5h12M2 8h12M2 12.5h12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+                  <path d="M2 3.5h12M2 8h12M2 12.5h12" stroke="currentColor" stroke-width="1.6"
+                    stroke-linecap="round" />
                 </svg>
               </button>
             </div>
@@ -381,14 +286,17 @@
         <div class="universe-head">
           <div>
             <span class="section-eyebrow">Beyond Web Development</span>
-            <h2 class="section-title">Explore the full<br>Two Pencils <em class="hero-italic">universe</em><span class="coral-dot">.</span></h2>
+            <h2 class="section-title">Explore the full<br>Two Pencils <em class="hero-italic">universe</em><span
+                class="coral-dot">.</span></h2>
           </div>
-          <p class="section-lead">This site showcases our web builds. Want brand identity, packaging, posters, illustrations, or studio tools? Jump straight into our main studio site or design portfolio.</p>
+          <p class="section-lead">This site showcases our web builds. Want brand identity, packaging, posters,
+            illustrations, or studio tools? Jump straight into our main studio site or design portfolio.</p>
         </div>
 
         <div class="portal-grid">
           <!-- Portal 1: Main Site -->
-          <a href="https://www.twopencils.design/" target="_blank" rel="noopener noreferrer" class="portal-card portal-card--dark tilt-card" data-tilt-max="8">
+          <a href="https://www.twopencils.design/" target="_blank" rel="noopener noreferrer"
+            class="portal-card portal-card--dark tilt-card" data-tilt-max="8">
             <div class="tilt-glare" aria-hidden="true"></div>
             <div class="portal-top">
               <span class="portal-tag">01 &bull; Main Studio</span>
@@ -397,24 +305,31 @@
             <div class="portal-brand-preview">
               <span class="brand-lockup brand-lockup--light brand-lockup--lg">
                 <span class="brand-wordmark-crop">
-                  <img src="assets/brand/logo.png" alt="Two Pencils Main Site" class="brand-wordmark-img" width="754" height="119">
+                  <img src="assets/brand/logo.png" alt="Two Pencils Main Site" class="brand-wordmark-img" width="754"
+                    height="119">
                 </span>
                 <span class="brand-bars" aria-hidden="true"><i></i><i></i></span>
               </span>
             </div>
             <h3>twopencils.design</h3>
-            <p>Our flagship studio home — branding, web design, SEO, digital marketing, AI automation, photography, case studies, and interactive brand tools (scope estimator, color studio, typography studio &amp; brand audit).</p>
+            <p>Our flagship studio home — branding, web design, SEO, digital marketing, AI automation, photography, case
+              studies, and interactive brand tools (scope estimator, color studio, typography studio &amp; brand audit).
+            </p>
             <div class="portal-chips">
               <span>Full Services</span><span>Case Studies</span><span>Studio Tools</span><span>Book a Call</span>
             </div>
             <div class="portal-cta">
               <span>Visit Main Site</span>
-              <svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M4 12L12 4M12 4H6M12 4V10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              <svg width="15" height="15" viewBox="0 0 16 16" fill="none">
+                <path d="M4 12L12 4M12 4H6M12 4V10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
             </div>
           </a>
 
           <!-- Portal 2: Design Portfolio -->
-          <a href="https://twopencils.framer.website/" target="_blank" rel="noopener noreferrer" class="portal-card portal-card--coral tilt-card" data-tilt-max="8">
+          <a href="https://twopencils.framer.website/" target="_blank" rel="noopener noreferrer"
+            class="portal-card portal-card--coral tilt-card" data-tilt-max="8">
             <div class="tilt-glare" aria-hidden="true"></div>
             <div class="portal-top">
               <span class="portal-tag">02 &bull; Visual &amp; Brand Work</span>
@@ -427,13 +342,17 @@
               <div class="visual-swatch swatch-4"><span>Illustration</span></div>
             </div>
             <h3>Design Portfolio</h3>
-            <p>Browse our curated visual design archive on Framer — logos, complete brand systems, food &amp; tea packaging, children’s book illustrations, sports posters, and high-impact social media campaigns.</p>
+            <p>Browse our curated visual design archive on Framer — logos, complete brand systems, food &amp; tea
+              packaging, children’s book illustrations, sports posters, and high-impact social media campaigns.</p>
             <div class="portal-chips">
               <span>Branding</span><span>Packaging</span><span>Posters</span><span>Social Campaigns</span>
             </div>
             <div class="portal-cta">
               <span>Open Design Portfolio</span>
-              <svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M4 12L12 4M12 4H6M12 4V10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              <svg width="15" height="15" viewBox="0 0 16 16" fill="none">
+                <path d="M4 12L12 4M12 4H6M12 4V10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
             </div>
           </a>
         </div>
@@ -446,9 +365,11 @@
         <div class="cap-header">
           <div>
             <span class="section-eyebrow section-eyebrow--light">What We Engineer</span>
-            <h2 class="section-title section-title--light">Web craft tailored<br>to growth<span class="coral-dot">.</span></h2>
+            <h2 class="section-title section-title--light">Web craft tailored<br>to growth<span
+                class="coral-dot">.</span></h2>
           </div>
-          <p class="stage-lead">From boutique storefronts and medical 3D product reveals to AI assistants and executive B2B sites — strategy comes before every pixel and line of code.</p>
+          <p class="stage-lead">From boutique storefronts and medical 3D product reveals to AI assistants and executive
+            B2B sites — strategy comes before every pixel and line of code.</p>
         </div>
 
         <div class="cap-grid">
@@ -456,7 +377,8 @@
             <div class="tilt-glare" aria-hidden="true"></div>
             <span class="cap-num">01</span>
             <h3>Brand &amp; Marketing Sites</h3>
-            <p>High-converting editorial websites that articulate your value clearly and earn instant trust across desktop and mobile.</p>
+            <p>High-converting editorial websites that articulate your value clearly and earn instant trust across
+              desktop and mobile.</p>
             <span class="cap-meta">Retail &bull; B2B &bull; Hospitality</span>
           </article>
 
@@ -464,7 +386,8 @@
             <div class="tilt-glare" aria-hidden="true"></div>
             <span class="cap-num">02</span>
             <h3>Interactive &amp; 3D Web</h3>
-            <p>Scroll-driven product inspections, canvas storytelling, and custom motion choreography that make visitors pause and explore.</p>
+            <p>Scroll-driven product inspections, canvas storytelling, and custom motion choreography that make visitors
+              pause and explore.</p>
             <span class="cap-meta">MedTech &bull; Concepts &bull; Launches</span>
           </article>
 
@@ -472,7 +395,8 @@
             <div class="tilt-glare" aria-hidden="true"></div>
             <span class="cap-num">03</span>
             <h3>AI Tools &amp; Web Apps</h3>
-            <p>Clean dashboards, conversational AI interfaces, booking workflows, and full-stack utilities engineered for clarity.</p>
+            <p>Clean dashboards, conversational AI interfaces, booking workflows, and full-stack utilities engineered
+              for clarity.</p>
             <span class="cap-meta">FinTech &bull; EdTech &bull; SaaS</span>
           </article>
 
@@ -480,7 +404,8 @@
             <div class="tilt-glare" aria-hidden="true"></div>
             <span class="cap-num">04</span>
             <h3>Speed, SEO &amp; Scale</h3>
-            <p>Semantic markup, Core Web Vitals optimization, local Coimbatore &amp; global SEO foundations, and ongoing studio care.</p>
+            <p>Semantic markup, Core Web Vitals optimization, local Coimbatore &amp; global SEO foundations, and ongoing
+              studio care.</p>
             <span class="cap-meta">Performance &bull; Schema &bull; Retainers</span>
           </article>
         </div>
@@ -502,12 +427,14 @@
           <div class="process-step">
             <span class="step-num">01</span>
             <h3>Sketch &amp; Strategy</h3>
-            <p>Audience clarity, conversion goals, sitemap architecture, and positioning before we touch visual layout.</p>
+            <p>Audience clarity, conversion goals, sitemap architecture, and positioning before we touch visual layout.
+            </p>
           </div>
           <div class="process-step">
             <span class="step-num">02</span>
             <h3>Design System</h3>
-            <p>Bespoke typography, brand palette harmony, interactive prototypes, and mobile-first responsive frames.</p>
+            <p>Bespoke typography, brand palette harmony, interactive prototypes, and mobile-first responsive frames.
+            </p>
           </div>
           <div class="process-step">
             <span class="step-num">03</span>
@@ -534,7 +461,8 @@
         <div class="quotes-grid">
           <blockquote class="quote-card tilt-card" data-tilt-max="5">
             <span class="quote-mark" aria-hidden="true">&ldquo;</span>
-            <p>The design turned out so good! The service is great and they delivered the exact results which I had in my mind.</p>
+            <p>The design turned out so good! The service is great and they delivered the exact results which I had in
+              my mind.</p>
             <footer><strong>Deepika</strong><span>Verified Client</span></footer>
           </blockquote>
           <blockquote class="quote-card tilt-card" data-tilt-max="5">
@@ -544,7 +472,8 @@
           </blockquote>
           <blockquote class="quote-card tilt-card" data-tilt-max="5">
             <span class="quote-mark" aria-hidden="true">&ldquo;</span>
-            <p>I’m truly impressed with their designing work. The choice of colours, layout and the elements are thoughtfully crafted to capture attention.</p>
+            <p>I’m truly impressed with their designing work. The choice of colours, layout and the elements are
+              thoughtfully crafted to capture attention.</p>
             <footer><strong>Helen O’Grady</strong><span>International Partner</span></footer>
           </blockquote>
         </div>
@@ -556,15 +485,20 @@
 
         <div class="trust-grid">
           <!-- Google Reviews -->
-          <a href="https://share.google/P8vJ02IlECqetYLmk" target="_blank" rel="noopener noreferrer" class="trust-card trust-card--google tilt-card" data-tilt-max="7">
+          <a href="https://share.google/P8vJ02IlECqetYLmk" target="_blank" rel="noopener noreferrer"
+            class="trust-card trust-card--google tilt-card" data-tilt-max="7">
             <div class="tilt-glare" aria-hidden="true"></div>
             <div class="trust-card-top">
               <span class="trust-icon" aria-hidden="true">
                 <svg width="24" height="24" viewBox="0 0 48 48">
-                  <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>
-                  <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>
-                  <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.55 10.79l7.98-6.2z"/>
-                  <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
+                  <path fill="#EA4335"
+                    d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z" />
+                  <path fill="#4285F4"
+                    d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z" />
+                  <path fill="#FBBC05"
+                    d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.55 10.79l7.98-6.2z" />
+                  <path fill="#34A853"
+                    d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z" />
                 </svg>
               </span>
               <span class="trust-verified">✓ Verified</span>
@@ -582,12 +516,14 @@
           </a>
 
           <!-- Trustpilot -->
-          <a href="https://www.trustpilot.com/review/twopencils.design" target="_blank" rel="noopener noreferrer" class="trust-card trust-card--trustpilot tilt-card" data-tilt-max="7">
+          <a href="https://www.trustpilot.com/review/twopencils.design" target="_blank" rel="noopener noreferrer"
+            class="trust-card trust-card--trustpilot tilt-card" data-tilt-max="7">
             <div class="tilt-glare" aria-hidden="true"></div>
             <div class="trust-card-top">
               <span class="trust-icon trust-icon--tp" aria-hidden="true">
                 <svg width="22" height="22" viewBox="0 0 24 24">
-                  <path fill="#fff" d="M12 2.5l2.8 6.9 7.4.5-5.7 4.8 1.8 7.3L12 18.1 5.7 22l1.8-7.3-5.7-4.8 7.4-.5L12 2.5z"/>
+                  <path fill="#fff"
+                    d="M12 2.5l2.8 6.9 7.4.5-5.7 4.8 1.8 7.3L12 18.1 5.7 22l1.8-7.3-5.7-4.8 7.4-.5L12 2.5z" />
                 </svg>
               </span>
               <span class="trust-verified">✓ Excellent</span>
@@ -605,7 +541,8 @@
           </a>
 
           <!-- DesignRush -->
-          <a href="https://www.designrush.com/agency/profile/two-pencils-design-studio" target="_blank" rel="noopener noreferrer" class="trust-card trust-card--designrush tilt-card" data-tilt-max="7">
+          <a href="https://www.designrush.com/agency/profile/two-pencils-design-studio" target="_blank"
+            rel="noopener noreferrer" class="trust-card trust-card--designrush tilt-card" data-tilt-max="7">
             <div class="tilt-glare" aria-hidden="true"></div>
             <div class="trust-card-top">
               <span class="trust-icon trust-icon--dr" aria-hidden="true">DR</span>
@@ -624,14 +561,15 @@
           </a>
 
           <!-- Behance -->
-          <a href="https://www.behance.net/TwoPencils" target="_blank" rel="noopener noreferrer" class="trust-card trust-card--behance tilt-card" data-tilt-max="7">
+          <a href="https://www.behance.net/TwoPencils" target="_blank" rel="noopener noreferrer"
+            class="trust-card trust-card--behance tilt-card" data-tilt-max="7">
             <div class="tilt-glare" aria-hidden="true"></div>
             <div class="trust-card-top">
               <span class="trust-icon trust-icon--be" aria-hidden="true">Bē</span>
               <span class="trust-verified">✓ Featured</span>
             </div>
             <div class="trust-score-row">
-              <strong>120+</strong>
+              <strong>20+</strong>
               <span class="trust-unit">Works</span>
             </div>
             <div class="trust-label">Behance Showcase</div>
@@ -655,33 +593,40 @@
           <span class="cta-indent">your next</span>
           <span>website<span class="coral-dot">.</span></span>
         </h2>
-        <p class="cta-desc">Tell us about your brand, product, or timeline. Typical business websites ship in 2–4 weeks with strategy, design, development, motion, and SEO foundations included.</p>
+        <p class="cta-desc">Tell us about your brand, product, or timeline. Typical business websites ship in 2–4 weeks
+          with strategy, design, development, motion, and SEO foundations included.</p>
 
         <div class="cta-actions">
-          <a href="mailto:contact@twopencils.design?subject=Website%20Project%20Inquiry%20%E2%80%94%20Two%20Pencils" class="btn-primary btn-primary--lg">
+          <a href="mailto:contact@twopencils.design?subject=Website%20Project%20Inquiry%20%E2%80%94%20Two%20Pencils"
+            class="btn-primary btn-primary--lg">
             <span>contact@twopencils.design</span>
             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-              <path d="M4 12L12 4M12 4H6M12 4V10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M4 12L12 4M12 4H6M12 4V10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round" />
             </svg>
           </a>
 
           <button type="button" class="btn-ghost btn-ghost--lg" id="copyEmailBtn">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
               <rect x="9" y="9" width="13" height="13" rx="2" stroke="currentColor" stroke-width="2" />
-              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" stroke="currentColor" stroke-width="2" />
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" stroke="currentColor"
+                stroke-width="2" />
             </svg>
             <span id="copyEmailText">Copy Email</span>
           </button>
 
-          <a href="https://wa.me/919486465877?text=Hi%20Two%20Pencils%2C%20I%20saw%20your%20website%20portfolio%20and%20would%20love%20to%20discuss%20a%20project!" target="_blank" rel="noopener noreferrer" class="btn-whatsapp">
+          <a href="https://wa.me/919486465877?text=Hi%20Two%20Pencils%2C%20I%20saw%20your%20website%20portfolio%20and%20would%20love%20to%20discuss%20a%20project!"
+            target="_blank" rel="noopener noreferrer" class="btn-whatsapp">
             <span>WhatsApp +91 94864 65877</span>
           </a>
         </div>
 
         <div class="cta-ecosystem-links">
-          <a href="https://www.twopencils.design/" target="_blank" rel="noopener noreferrer">Visit Main Studio Site (twopencils.design) ↗</a>
+          <a href="https://www.twopencils.design/" target="_blank" rel="noopener noreferrer">Visit Main Studio Site
+            (twopencils.design) ↗</a>
           <span>&bull;</span>
-          <a href="https://twopencils.framer.website/" target="_blank" rel="noopener noreferrer">Browse Design Portfolio (Framer) ↗</a>
+          <a href="https://twopencils.framer.website/" target="_blank" rel="noopener noreferrer">Browse Design Portfolio
+            (Framer) ↗</a>
         </div>
       </div>
     </section>
@@ -695,14 +640,18 @@
         <div class="footer-brand">
           <span class="brand-lockup brand-lockup--light brand-lockup--lg">
             <span class="brand-wordmark-crop">
-              <img src="assets/brand/logo.png" alt="Two Pencils Design Studio" class="brand-wordmark-img" width="754" height="119">
+              <img src="assets/brand/logo.png" alt="Two Pencils Design Studio" class="brand-wordmark-img" width="754"
+                height="119">
             </span>
             <span class="brand-bars" aria-hidden="true"><i></i><i></i></span>
           </span>
-          <p class="footer-tagline">Creative web design &amp; branding studio founded by Nithya in Coimbatore, crafting meaningful digital experiences for brands worldwide.</p>
+          <p class="footer-tagline">Creative web design &amp; branding studio founded by Nithya in Coimbatore, crafting
+            meaningful digital experiences for brands worldwide.</p>
           <div class="footer-quick-links">
-            <a href="https://www.twopencils.design/" target="_blank" rel="noopener noreferrer" class="footer-main-link">Main Site ↗</a>
-            <a href="https://twopencils.framer.website/" target="_blank" rel="noopener noreferrer" class="footer-main-link">Design Portfolio ↗</a>
+            <a href="https://www.twopencils.design/" target="_blank" rel="noopener noreferrer"
+              class="footer-main-link">Main Site ↗</a>
+            <a href="https://twopencils.framer.website/" target="_blank" rel="noopener noreferrer"
+              class="footer-main-link">Design Portfolio ↗</a>
           </div>
         </div>
 
@@ -716,15 +665,21 @@
           </div>
           <div class="footer-col">
             <p class="footer-heading">Two Pencils Links</p>
-            <a href="https://www.twopencils.design/" target="_blank" rel="noopener noreferrer">Main Site (twopencils.design)</a>
-            <a href="https://twopencils.framer.website/" target="_blank" rel="noopener noreferrer">Design Portfolio (Framer)</a>
-            <a href="https://www.twopencils.design/case-studies" target="_blank" rel="noopener noreferrer">Brand Case Studies</a>
-            <a href="https://www.twopencils.design/services/web-design" target="_blank" rel="noopener noreferrer">Web Design Service</a>
+            <a href="https://www.twopencils.design/" target="_blank" rel="noopener noreferrer">Main Site
+              (twopencils.design)</a>
+            <a href="https://twopencils.framer.website/" target="_blank" rel="noopener noreferrer">Design Portfolio
+              (Framer)</a>
+            <a href="https://www.twopencils.design/case-studies" target="_blank" rel="noopener noreferrer">Brand Case
+              Studies</a>
+            <a href="https://www.twopencils.design/services/web-design" target="_blank" rel="noopener noreferrer">Web
+              Design Service</a>
           </div>
           <div class="footer-col">
             <p class="footer-heading">Connect</p>
-            <a href="https://www.instagram.com/twopencils.design" target="_blank" rel="noopener noreferrer">Instagram</a>
-            <a href="https://www.linkedin.com/company/two-pencils-design-studio/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://www.instagram.com/twopencils.design" target="_blank"
+              rel="noopener noreferrer">Instagram</a>
+            <a href="https://www.linkedin.com/company/two-pencils-design-studio/" target="_blank"
+              rel="noopener noreferrer">LinkedIn</a>
             <a href="https://www.behance.net/TwoPencils" target="_blank" rel="noopener noreferrer">Behance</a>
             <a href="tel:+919486465877">+91 94864 65877</a>
           </div>
