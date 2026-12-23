@@ -1,0 +1,10 @@
+{
+  "name": "two-pencils-website-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Two Pencils Design Studio — Web Development & Digital Experience Portfolio",
+  "scripts": {
+    "dev": "node dev-server.js",
+    "start": "node dev-server.js"
+  }
+}
